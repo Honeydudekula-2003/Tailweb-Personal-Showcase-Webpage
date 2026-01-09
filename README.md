@@ -31,6 +31,9 @@ The project demonstrates clean UI design and utility-first styling for building 
 - HTML5
 - Tailwind CSS
 
+## preview
+[TailWeb](c:\Users\baji\Pictures\Screenshots\tailweb.ss.png)
+
 ## Purpose
 This project was built to practice Tailwind CSS and UI layout design while creating a professional showcase landing page suitable for brand or product presentation.
 
